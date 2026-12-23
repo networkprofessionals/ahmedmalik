@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engr. Ahmed Malik | Cisco Master Trainer &amp; CEO Networks Professionals</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0F172A;
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-mono-code {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+    @keyframes pulseNode {
+      0%, 100% { opacity: 0.45; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.18); }
+    }
+    .pulse-node {
+      transform-origin: center;
+      animation: pulseNode 3.2s ease-in-out infinite;
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -120; }
+    }
+    .network-dash {
+      stroke-dasharray: 6 6;
+      animation: dashFlow 4s linear infinite;
+    }
+    .glass-card {
+      background: rgba(30, 41, 59, 0.65);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    .glass-nav {
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-500 selection:text-white">
+
+  <!-- =========================================================
+       STICKY NAVIGATION BAR
+  ========================================================== -->
+  <header class="sticky top-0 z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Custom Brand Emblem & Logo -->
+        <a href="#top" class="flex items-center gap-3.5 group">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#0284C7] via-[#06B6D4] to-[#0F172A] p-0.5 shadow-lg shadow-sky-500/20 group-hover:scale-105 transition-transform">
+            <div class="w-full h-full rounded-[10px] bg-[#0F172A] flex items-center justify-center">
+              <!-- Custom Networks Professionals + Cisco Bridge SVG Emblem -->
+              <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="15" width="2.5" height="6" rx="1.25" fill="#38BDF8"/>
+                <rect x="8.5" y="11" width="2.5" height="10" rx="1.25" fill="#06B6D4"/>
+                <rect x="13" y="7" width="2.5" height="14" rx="1.25" fill="#0284C7"/>
+                <rect x="17.5" y="11" width="2.5" height="10" rx="1.25" fill="#06B6D4"/>
+                <rect x="22" y="7" width="2.5" height="14" rx="1.25" fill="#0284C7"/>
+                <rect x="26.5" y="11" width="2.5" height="10" rx="1.25" fill="#06B6D4"/>
+                <rect x="31" y="15" width="2.5" height="6" rx="1.25" fill="#38BDF8"/>
+                <path d="M6 26C11 23.5 25 23.5 30 26" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="18" cy="28.5" r="2" fill="#F59E0B"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <div class="font-display font-extrabold text-base sm:text-lg tracking-tight text-white leading-none">
+              NETWORKS <span class="text-[#38BDF8]">PROFESSIONALS</span>
+            </div>
+            <div class="text-[11px] font-medium text-slate-400 tracking-wider uppercase mt-1">
+              Engr. Ahmed Malik &bull; Cisco ASC/ITC
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+          <a href="#profile" class="hover:text-[#38BDF8] transition-colors">Leadership &amp; Collaborations</a>
+          <a href="#programs" class="hover:text-[#38BDF8] transition-colors">CCNA Programs</a>
+          <a href="#schedules" class="hover:text-[#38BDF8] transition-colors">Schedules</a>
+          <a href="#certification" class="hover:text-[#38BDF8] transition-colors">Vouchers &amp; Kit</a>
+          <a href="#faq" class="hover:text-[#38BDF8] transition-colors">FAQ</a>
+        </nav>
+
+        <!-- Desktop Action Buttons -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="https://www.facebook.com/NetworksProfessionals" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-semibold transition-all"
+             title="Follow Networks Professionals on Facebook">
+            <svg class="w-4 h-4 text-[#38BDF8]" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+            </svg>
+            <span>Facebook</span>
+          </a>
+          <a href="https://forms.gle/q67bZ4xmMNKxTAQo6" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#0284C7] to-[#06B6D4] hover:from-sky-500 hover:to-cyan-400 text-white text-xs sm:text-sm font-bold shadow-lg shadow-sky-500/25 transition-all">
+            <span>Enroll Now</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu"
+                class="lg:hidden p-2.5 rounded-xl bg-slate-800 border border-slate-700 text-slate-200 hover:text-white">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-[#0F172A] border-b border-slate-800 px-4 pt-3 pb-6 space-y-3">
+      <a href="#profile" class="block py-2 text-sm font-semibold text-slate-200 hover:text-[#38BDF8]">Leadership &amp; Collaborations</a>
+      <a href="#programs" class="block py-2 text-sm font-semibold text-slate-200 hover:text-[#38BDF8]">CCNA Programs (Cyber / Cloud / AI)</a>
+      <a href="#schedules" class="block py-2 text-sm font-semibold text-slate-200 hover:text-[#38BDF8]">Batch Schedules &amp; 1-on-1</a>
+      <a href="#certification" class="block py-2 text-sm font-semibold text-slate-200 hover:text-[#38BDF8]">Exam Vouchers &amp; Study Kit</a>
+      <a href="#register" class="block py-2 text-sm font-semibold text-slate-200 hover:text-[#38BDF8]">Registration &amp; Inquiry</a>
+      <div class="pt-3 border-t border-slate-800 flex flex-col sm:flex-row gap-3">
+        <a href="https://forms.gle/q67bZ4xmMNKxTAQo6" target="_blank" rel="noopener noreferrer"
+           class="w-full text-center py-3 rounded-xl bg-gradient-to-r from-[#0284C7] to-[#06B6D4] text-white font-bold text-sm">
+          Official Google Registration Form
+        </a>
+        <a href="https://www.facebook.com/NetworksProfessionals" target="_blank" rel="noopener noreferrer"
+           class="w-full text-center py-3 rounded-xl bg-slate-800 border border-slate-700 text-slate-200 font-semibold text-sm">
+          Visit Facebook Page
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       1. EXECUTIVE HERO & PROFILE SECTION
+  ========================================================== -->
+  <section id="top" class="relative pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+    <!-- Background Network Mesh SVG -->
+    <svg class="absolute inset-0 w-full h-full opacity-20 pointer-events-none" viewBox="0 0 1440 800" fill="none">
+      <defs>
+        <radialGradient id="heroGlow" cx="72%" cy="35%" r="55%">
+          <stop offset="0%" stop-color="#0284C7" stop-opacity="0.55" />
+          <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <rect width="1440" height="800" fill="url(#heroGlow)" />
+      <g stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.45">
+        <line x1="880" y1="120" x2="1120" y2="230" class="network-dash" />
+        <line x1="1120" y1="230" x2="1340" y2="150" />
+        <line x1="1120" y1="230" x2="1270" y2="420" class="network-dash" />
+        <line x1="1120" y1="230" x2="950" y2="450" />
+        <line x1="950" y1="450" x2="1160" y2="620" class="network-dash" />
+        <line x1="1270" y1="420" x2="1160" y2="620" />
+      </g>
+      <g fill="#06B6D4">
+        <circle cx="880" cy="120" r="5" />
+        <circle cx="1120" cy="230" r="8" class="pulse-node" />
+        <circle cx="1340" cy="150" r="5" />
+        <circle cx="1270" cy="420" r="7" />
+        <circle cx="950" cy="450" r="6" />
+        <circle cx="1160" cy="620" r="7" />
+      </g>
+    </svg>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Left Column: Executive Introduction & Titles -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-4 py-2 rounded-full bg-sky-500/10 border border-sky-400/30 text-sky-300 text-xs sm:text-sm font-semibold">
+            <span class="w-2 h-2 rounded-full bg-[#10B981] animate-ping"></span>
+            <span>Cisco Networking Academy Leadership &bull; New Monthly Batches Open</span>
+          </div>
+
+          <div>
+            <p class="text-sm sm:text-base font-bold uppercase tracking-widest text-[#38BDF8] mb-2">
+              Executive Profile &amp; Technical Academy
+            </p>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.08]">
+              Engr. Ahmed Malik
+            </h1>
+            <p class="mt-3 text-lg sm:text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#38BDF8] via-[#06B6D4] to-[#10B981]">
+              Cisco Master Trainer &bull; CEO at Networks Professionals
+            </p>
+          </div>
+
+          <!-- 4 Core Leadership Title Badges -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+            <div class="glass-card rounded-xl p-3.5 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-lg bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-[#38BDF8] shrink-0 font-bold">
+                01
+              </div>
+              <div>
+                <div class="text-xs text-slate-400 font-medium">Official Governance Role</div>
+                <div class="text-sm font-bold text-white">Advisor to Cisco ASC / ITC</div>
+              </div>
+            </div>
+
+            <div class="glass-card rounded-xl p-3.5 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-lg bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-[#06B6D4] shrink-0 font-bold">
+                02
+              </div>
+              <div>
+                <div class="text-xs text-slate-400 font-medium">Executive Leadership</div>
+                <div class="text-sm font-bold text-white">CEO, Networks Professionals</div>
+              </div>
+            </div>
+
+            <div class="glass-card rounded-xl p-3.5 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-lg bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-[#10B981] shrink-0 font-bold">
+                03
+              </div>
+              <div>
+                <div class="text-xs text-slate-400 font-medium">National Outreach</div>
+                <div class="text-sm font-bold text-white">Director, Technology Awareness Program</div>
+              </div>
+            </div>
+
+            <div class="glass-card rounded-xl p-3.5 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-lg bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-[#F59E0B] shrink-0 font-bold">
+                04
+              </div>
+              <div>
+                <div class="text-xs text-slate-400 font-medium">Global Faculty Enablement</div>
+                <div class="text-sm font-bold text-white">Cisco Master Trainer (CCAI)</div>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Empowering students, IT professionals, and university faculty with hands-on <strong>Cisco Networking</strong>, <strong>Cybersecurity</strong>, <strong>Cloud Computing</strong>, and <strong>Artificial Intelligence</strong> expertise—backed by official Cisco exam vouchers and structured lab mentorship.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="https://forms.gle/q67bZ4xmMNKxTAQo6" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-gradient-to-r from-[#0284C7] to-[#06B6D4] hover:from-sky-500 hover:to-cyan-400 text-white font-bold text-base shadow-xl shadow-sky-500/25 transition-all">
+              <span>Register via Google Form</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </a>
+
+            <a href="https://www.facebook.com/NetworksProfessionals" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-600 text-white font-semibold text-base transition-all">
+              <svg class="w-5 h-5 text-[#38BDF8]" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+              </svg>
+              <span>Follow on Facebook</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Executive Digital Credential & Network Topology Card -->
+        <div class="lg:col-span-5">
+          <div class="relative animate-float">
+            <div class="absolute -inset-1 rounded-3xl bg-gradient-to-r from-[#0284C7] via-[#06B6D4] to-[#10B981] opacity-30 blur-xl"></div>
+            <div class="relative rounded-3xl bg-[#111c33] border border-sky-400/30 p-6 sm:p-8 shadow-2xl">
+
+              <!-- Top Brand Header inside Card -->
+              <div class="flex items-center justify-between border-b border-slate-800 pb-5 mb-6">
+                <div class="flex items-center gap-3.5">
+                  <!-- Vector Monogram Avatar & Cisco Signal Emblem -->
+                  <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#0284C7] to-[#0F172A] border border-sky-400/40 flex flex-col items-center justify-center shadow-inner">
+                    <span class="font-display font-extrabold text-xl text-white tracking-tight">AM</span>
+                    <div class="flex items-end gap-0.5 mt-1">
+                      <span class="w-1 h-1.5 bg-cyan-300 rounded-full"></span>
+                      <span class="w-1 h-2.5 bg-sky-400 rounded-full"></span>
+                      <span class="w-1 h-3.5 bg-emerald-400 rounded-full"></span>
+                      <span class="w-1 h-2.5 bg-sky-400 rounded-full"></span>
+                      <span class="w-1 h-1.5 bg-cyan-300 rounded-full"></span>
+                    </div>
+                  </div>
+                  <div>
+                    <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-[11px] font-bold uppercase tracking-wider">
+                      Verified Cisco Master Trainer
+                    </span>
+                    <h2 class="text-xl font-extrabold text-white mt-1">Engr. Ahmed Malik</h2>
+                    <p class="text-xs text-slate-400">Advisor to Cisco ASC/ITC &bull; CEO Networks Professionals</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Impact Metrics Grid -->
+              <div class="grid grid-cols-2 gap-3.5 mb-6">
+                <div class="rounded-2xl bg-slate-900/90 border border-slate-800 p-4">
+                  <div class="text-2xl sm:text-3xl font-extrabold text-[#38BDF8]">44,000+</div>
+                  <div class="text-xs font-medium text-slate-400 mt-1">Students &amp; Learners Mentored</div>
+                </div>
+                <div class="rounded-2xl bg-slate-900/90 border border-slate-800 p-4">
+                  <div class="text-2xl sm:text-3xl font-extrabold text-[#F59E0B]">Global #1</div>
+                  <div class="text-xs font-medium text-slate-400 mt-1">Cisco Learn-A-Thon CyberCup</div>
+                </div>
+                <div class="rounded-2xl bg-slate-900/90 border border-slate-800 p-4">
+                  <div class="text-2xl sm:text-3xl font-extrabold text-[#10B981]">CCAI</div>
+                  <div class="text-xs font-medium text-slate-400 mt-1">International Faculty Trainer</div>
+                </div>
+                <div class="rounded-2xl bg-slate-900/90 border border-slate-800 p-4">
+                  <div class="text-2xl sm:text-3xl font-extrabold text-cyan-300">Monthly</div>
+                  <div class="text-xs font-medium text-slate-400 mt-1">New Global Cohorts Starting</div>
+                </div>
+              </div>
+
+              <!-- Custom Vector Cisco Packet Tracer / Next-Gen Stack Illustration -->
+              <div class="rounded-2xl bg-slate-950/90 border border-slate-800 p-4">
+                <div class="flex items-center justify-between text-[11px] font-mono-code text-slate-400 mb-2">
+                  <span>NEXT-GEN CCNA ARCHITECTURE</span>
+                  <span class="text-emerald-400">● ACTIVE LABS</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-center text-xs font-semibold">
+                  <div class="py-2 px-2 rounded-lg bg-sky-950/80 border border-sky-500/30 text-sky-300">
+                    CCNA + Cyber
+                  </div>
+                  <div class="py-2 px-2 rounded-lg bg-cyan-950/80 border border-cyan-500/30 text-cyan-300">
+                    CCNA + Cloud
+                  </div>
+                  <div class="py-2 px-2 rounded-lg bg-emerald-950/80 border border-emerald-500/30 text-emerald-300">
+                    CCNA + AI
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       2. MAIN INSTITUTIONAL COLLABORATIONS (SCO, PGC, TEVTA AJK)
+  ========================================================== -->
+  <section id="profile" class="py-16 bg-[#0B1120] border-y border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#06B6D4]">
+          Strategic Academic &amp; Telecom Partnerships
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-2">
+          Main Institutional Collaborations
+        </h2>
+        <p class="text-slate-400 text-sm sm:text-base mt-3">
+          Driving nationwide digital transformation, Cisco Networking Academy faculty enablement, and industry-ready technical certification programs alongside premier institutions.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Partner 1: SCO -->
+        <div class="glass-card rounded-2xl p-7 hover:border-sky-400/50 transition-all group">
+          <div class="flex items-center justify-between mb-5">
+            <div class="w-14 h-14 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center">
+              <svg class="w-8 h-8 text-[#38BDF8]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z" />
+              </svg>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 font-mono-code text-xs font-bold">
+              TELECOM &amp; STP
+            </span>
+          </div>
+          <h3 class="text-xl font-extrabold text-white group-hover:text-[#38BDF8] transition-colors">
+            SCO (Special Communications Organization)
+          </h3>
+          <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">
+            Strategic collaboration across <strong>SCO Software Technology Parks (STPs)</strong> to empower youth, IT startups, and telecom engineers in Azad Jammu &amp; Kashmir and Gilgit-Baltistan with Cisco networking and cybersecurity skills.
+          </p>
+        </div>
+
+        <!-- Partner 2: PGC -->
+        <div class="glass-card rounded-2xl p-7 hover:border-cyan-400/50 transition-all group">
+          <div class="flex items-center justify-between mb-5">
+            <div class="w-14 h-14 rounded-2xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center">
+              <svg class="w-8 h-8 text-[#06B6D4]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342" />
+              </svg>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-cyan-500/15 text-cyan-300 font-mono-code text-xs font-bold">
+              HIGHER EDUCATION
+            </span>
+          </div>
+          <h3 class="text-xl font-extrabold text-white group-hover:text-[#06B6D4] transition-colors">
+            PGC (Punjab Group of Colleges)
+          </h3>
+          <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">
+            Large-scale academic integration, instructor capacity building, and student career pathways bridging college curricula with globally recognized Cisco Networking Academy certifications.
+          </p>
+        </div>
+
+        <!-- Partner 3: TEVTA AJK -->
+        <div class="glass-card rounded-2xl p-7 hover:border-emerald-400/50 transition-all group">
+          <div class="flex items-center justify-between mb-5">
+            <div class="w-14 h-14 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center">
+              <svg class="w-8 h-8 text-[#10B981]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085" />
+              </svg>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 font-mono-code text-xs font-bold">
+              TECHNICAL VOCATIONAL
+            </span>
+          </div>
+          <h3 class="text-xl font-extrabold text-white group-hover:text-[#10B981] transition-colors">
+            TEVTA AJK
+          </h3>
+          <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">
+            Technical Education &amp; Vocational Training Authority (Azad Jammu &amp; Kashmir) collaboration focused on practical lab modernization, instructor training, and workforce readiness.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. FLAGSHIP TRAINING PROGRAMS OFFERED
+  ========================================================== -->
+  <section id="programs" class="py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#38BDF8]">
+            Future-Ready Dual-Skill Tracks
+          </span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mt-2">
+            Trainings Offered
+          </h2>
+          <p class="text-slate-400 text-base sm:text-lg mt-3 max-w-2xl">
+            Every program combines core <strong>Cisco CCNA Enterprise Networking</strong> with high-demand next-generation specializations, real labs, and official Cisco certification preparation.
+          </p>
+        </div>
+
+        <!-- Interactive Track Filter Tabs -->
+        <div class="inline-flex flex-wrap gap-2 bg-slate-900 p-1.5 rounded-2xl border border-slate-800 self-start">
+          <button type="button" onclick="filterPrograms('all', this)" class="prog-filter-btn active px-4 py-2 rounded-xl bg-[#0284C7] text-white text-xs font-bold transition-all cursor-pointer">
+            All Tracks (3)
+          </button>
+          <button type="button" onclick="filterPrograms('cyber', this)" class="prog-filter-btn px-4 py-2 rounded-xl text-slate-300 hover:text-white text-xs font-bold transition-all cursor-pointer">
+            Cybersecurity
+          </button>
+          <button type="button" onclick="filterPrograms('cloud', this)" class="prog-filter-btn px-4 py-2 rounded-xl text-slate-300 hover:text-white text-xs font-bold transition-all cursor-pointer">
+            Cloud Computing
+          </button>
+          <button type="button" onclick="filterPrograms('ai', this)" class="prog-filter-btn px-4 py-2 rounded-xl text-slate-300 hover:text-white text-xs font-bold transition-all cursor-pointer">
+            Artificial Intelligence
+          </button>
+        </div>
+      </div>
+
+      <!-- 3 Flagship Course Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+        <!-- Track 1: CCNA WITH CYBERSECURITY -->
+        <article data-track="cyber" class="program-card rounded-3xl bg-[#111c33] border border-sky-500/30 p-7 sm:p-8 flex flex-col justify-between shadow-xl hover:-translate-y-1.5 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-6">
+              <span class="px-3.5 py-1.5 rounded-xl bg-sky-500/15 border border-sky-400/30 text-sky-300 font-mono-code text-xs font-bold">
+                TRACK 01 &bull; SECURITY
+              </span>
+              <span class="text-xs font-bold text-emerald-400">Cisco Certified Track</span>
+            </div>
+
+            <!-- Vector Shield + Router Illustration -->
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#0284C7] to-sky-900 flex items-center justify-center mb-5 shadow-lg shadow-sky-500/20">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+              </svg>
+            </div>
+
+            <h3 class="text-2xl font-extrabold text-white leading-snug">
+              CCNA WITH CYBERSECURITY
+            </h3>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Master enterprise routing, switching, IPv4/IPv6 subnetting, and VLANs paired with modern network defense, firewall policies, VPN tunneling, and threat mitigation.
+            </p>
+
+            <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-slate-200 border-t border-slate-800 pt-5">
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#38BDF8] font-bold">✓</span>
+                <span>Enterprise Routing, Switching, OSPF, NAT &amp; VLAN Security</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#38BDF8] font-bold">✓</span>
+                <span>ACLs, Port Security, DHCP Snooping, AAA &amp; IPSec VPNs</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#38BDF8] font-bold">✓</span>
+                <span>Threat Detection, SOC Fundamentals &amp; Packet Tracer Defense Labs</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#10B981] font-bold">✓</span>
+                <span>Includes Cisco Exam Vouchers &amp; Exam Prep Soft Material</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-5 border-t border-slate-800 flex flex-col gap-2.5">
+            <button type="button" onclick="selectCourseForForm('CCNA with Cybersecurity')"
+                    class="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#0284C7] to-[#06B6D4] hover:from-sky-500 hover:to-cyan-400 text-white font-bold text-sm transition-all cursor-pointer">
+              Select &amp; Enroll in CCNA + Cybersecurity
+            </button>
+          </div>
+        </article>
+
+        <!-- Track 2: CCNA WITH CLOUD COMPUTING -->
+        <article data-track="cloud" class="program-card rounded-3xl bg-[#111c33] border border-cyan-500/30 p-7 sm:p-8 flex flex-col justify-between shadow-xl hover:-translate-y-1.5 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-6">
+              <span class="px-3.5 py-1.5 rounded-xl bg-cyan-500/15 border border-cyan-400/30 text-cyan-300 font-mono-code text-xs font-bold">
+                TRACK 02 &bull; CLOUD
+              </span>
+              <span class="text-xs font-bold text-emerald-400">Cisco Certified Track</span>
+            </div>
+
+            <!-- Vector Cloud + Network Nodes Illustration -->
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#06B6D4] to-cyan-900 flex items-center justify-center mb-5 shadow-lg shadow-cyan-500/20">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z" />
+              </svg>
+            </div>
+
+            <h3 class="text-2xl font-extrabold text-white leading-snug">
+              CCNA WITH CLOUD COMPUTING
+            </h3>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Build a rock-solid CCNA networking foundation integrated with cloud architecture, virtualization, hybrid cloud connectivity, and Software-Defined Networking (SDN).
+            </p>
+
+            <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-slate-200 border-t border-slate-800 pt-5">
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#06B6D4] font-bold">✓</span>
+                <span>Full CCNA Core: IP Connectivity, IP Services &amp; Network Access</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#06B6D4] font-bold">✓</span>
+                <span>Virtualization, VPC Networking, Hybrid Cloud &amp; BGP/WAN Basics</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#06B6D4] font-bold">✓</span>
+                <span>REST APIs, JSON, Network Automation &amp; Controller Architecture</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#10B981] font-bold">✓</span>
+                <span>Includes Cisco Exam Vouchers &amp; Exam Prep Soft Material</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-5 border-t border-slate-800 flex flex-col gap-2.5">
+            <button type="button" onclick="selectCourseForForm('CCNA with Cloud Computing')"
+                    class="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#0284C7] to-[#06B6D4] hover:from-sky-500 hover:to-cyan-400 text-white font-bold text-sm transition-all cursor-pointer">
+              Select &amp; Enroll in CCNA + Cloud
+            </button>
+          </div>
+        </article>
+
+        <!-- Track 3: CCNA WITH ARTIFICIAL INTELLIGENCE (AI) -->
+        <article data-track="ai" class="program-card rounded-3xl bg-[#111c33] border border-emerald-500/35 p-7 sm:p-8 flex flex-col justify-between shadow-xl hover:-translate-y-1.5 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-6">
+              <span class="px-3.5 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 font-mono-code text-xs font-bold">
+                TRACK 03 &bull; AI &amp; AUTOMATION
+              </span>
+              <span class="text-xs font-bold text-amber-400">High-Demand Track</span>
+            </div>
+
+            <!-- Vector AI Neural + Network Core Illustration -->
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#10B981] to-teal-900 flex items-center justify-center mb-5 shadow-lg shadow-emerald-500/20">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12H3m18 0h-1.5m-15 3.75H3m18 0h-1.5M8.25 19.5V21M12 3v1.5m0 15V21m3.75-18v1.5m0 15V21m-9-1.5h10.5a2.25 2.25 0 002.25-2.25V6.75a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 6.75v10.5a2.25 2.25 0 002.25 2.25zm.75-12h9v9h-9v-9z" />
+              </svg>
+            </div>
+
+            <h3 class="text-2xl font-extrabold text-white leading-snug">
+              CCNA WITH ARTIFICIAL INTELLIGENCE (AI)
+            </h3>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Combine complete CCNA network engineering with Artificial Intelligence fundamentals, AI-driven network telemetry, intent-based networking, and smart automation workflows.
+            </p>
+
+            <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-slate-200 border-t border-slate-800 pt-5">
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#10B981] font-bold">✓</span>
+                <span>Complete CCNA Routing, Switching, Wireless &amp; IP Infrastructure</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#10B981] font-bold">✓</span>
+                <span>AI &amp; Machine Learning Foundations for Network Engineers</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#10B981] font-bold">✓</span>
+                <span>AI-Assisted Troubleshooting, Intent-Based Networking &amp; Telemetry</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#10B981] font-bold">✓</span>
+                <span>Includes Cisco Exam Vouchers &amp; Exam Prep Soft Material</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-5 border-t border-slate-800 flex flex-col gap-2.5">
+            <button type="button" onclick="selectCourseForForm('CCNA with Artificial Intelligence (AI)')"
+                    class="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#0284C7] to-[#10B981] hover:from-sky-500 hover:to-emerald-400 text-white font-bold text-sm transition-all cursor-pointer">
+              Select &amp; Enroll in CCNA + AI
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. FLEXIBLE BATCH & SCHEDULE OPTIONS
+  ========================================================== -->
+  <section id="schedules" class="py-18 py-20 bg-[#0B1120] border-y border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#10B981]">
+          Designed for Students &amp; Working Professionals
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+          Flexible Batch &amp; Learning Schedules
+        </h2>
+        <p class="text-slate-400 text-sm sm:text-base mt-3">
+          Whether you are a full-time university student, working network engineer, or corporate executive, choose a schedule that fits your routine.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <!-- Schedule Card 1: Monthly Batches -->
+        <div class="rounded-3xl bg-slate-900/90 border border-slate-800 p-8 relative overflow-hidden">
+          <div class="w-12 h-12 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-[#38BDF8] mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+            </svg>
+          </div>
+          <span class="inline-block px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 text-xs font-bold mb-3">
+            CONTINUOUS INTAKE
+          </span>
+          <h3 class="text-xl font-extrabold text-white">New Batches Starting Every Month</h3>
+          <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+            No long waiting periods—fresh cohorts launch in the <strong>1st and 3rd week of every month</strong> with structured orientation, lab setup, and Cisco NetAcad onboarding.
+          </p>
+        </div>
+
+        <!-- Schedule Card 2: Regular & Weekend Classes -->
+        <div class="rounded-3xl bg-slate-900/90 border border-cyan-500/35 p-8 relative overflow-hidden">
+          <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-[#06B6D4] mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <span class="inline-block px-3 py-1 rounded-full bg-cyan-500/15 text-cyan-300 text-xs font-bold mb-3">
+            STUDENTS &amp; PROFESSIONALS
+          </span>
+          <h3 class="text-xl font-extrabold text-white">Regular &amp; Weekend Classes</h3>
+          <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+            Choose <strong>Weekday Regular Sessions</strong> for accelerated completion or dedicated <strong>Saturday &amp; Sunday Weekend Batches</strong> engineered specifically for working professionals.
+          </p>
+        </div>
+
+        <!-- Schedule Card 3: Special One-to-One Classes -->
+        <div class="rounded-3xl bg-gradient-to-br from-[#111c33] to-slate-900 border border-amber-400/40 p-8 relative overflow-hidden shadow-lg">
+          <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-[#F59E0B] mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+            </svg>
+          </div>
+          <span class="inline-block px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 text-xs font-bold mb-3">
+            VIP EXECUTIVE COACHING
+          </span>
+          <h3 class="text-xl font-extrabold text-white">Special One-to-One Classes</h3>
+          <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+            Personalized <strong>1-on-1 live mentorship at your convenient timing</strong>—ideal for international learners across different time zones, fast-track exam candidates, and senior engineers.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. COMPLETE CERTIFICATION, VOUCHERS & STUDY PACKAGE
+  ========================================================== -->
+  <section id="certification" class="py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-gradient-to-br from-[#111c33] via-[#0F172A] to-[#0b2538] border border-sky-500/30 p-8 sm:p-12 lg:p-14 shadow-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+          <div class="lg:col-span-6 space-y-5">
+            <span class="inline-block px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-bold uppercase tracking-wider">
+              End-to-End Certification Support
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+              Training with Cisco Certification, Exam Vouchers &amp; Complete Study Material
+            </h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              We don’t just teach theory—we guide you from your very first Packet Tracer topology all the way to passing your international Cisco certification exam on the first attempt.
+            </p>
+            <div class="pt-2">
+              <a href="https://forms.gle/q67bZ4xmMNKxTAQo6" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#10B981] hover:bg-emerald-400 text-slate-950 font-extrabold text-sm transition-all shadow-lg shadow-emerald-500/20">
+                <span>Request Fee &amp; Exam Voucher Details</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="rounded-2xl bg-slate-900/90 border border-slate-800 p-5">
+              <div class="text-xs font-mono-code font-bold text-[#38BDF8] mb-1.5">01 &bull; OFFICIAL CREDENTIAL</div>
+              <h3 class="text-lg font-bold text-white">Cisco Certification Pathway</h3>
+              <p class="text-xs sm:text-sm text-slate-400 mt-1.5 leading-relaxed">
+                Structured alignment with Cisco Networking Academy standards and global Pearson VUE certification exams.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-slate-900/90 border border-slate-800 p-5">
+              <div class="text-xs font-mono-code font-bold text-[#F59E0B] mb-1.5">02 &bull; EXAM VOUCHERS</div>
+              <h3 class="text-lg font-bold text-white">Cisco Exam Vouchers</h3>
+              <p class="text-xs sm:text-sm text-slate-400 mt-1.5 leading-relaxed">
+                Complete guidance and facilitation for official Cisco certification exam vouchers and exam scheduling.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-slate-900/90 border border-slate-800 p-5">
+              <div class="text-xs font-mono-code font-bold text-[#06B6D4] mb-1.5">03 &bull; STUDY MATERIAL</div>
+              <h3 class="text-lg font-bold text-white">Comprehensive Study Material</h3>
+              <p class="text-xs sm:text-sm text-slate-400 mt-1.5 leading-relaxed">
+                Curated architecture notes, IPv4/IPv6 subnetting cheat sheets, CLI command references, and topology guides.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-slate-900/90 border border-slate-800 p-5">
+              <div class="text-xs font-mono-code font-bold text-[#10B981] mb-1.5">04 &bull; EXAM PREP SOFT MATERIAL</div>
+              <h3 class="text-lg font-bold text-white">Exam Preparation Soft Material</h3>
+              <p class="text-xs sm:text-sm text-slate-400 mt-1.5 leading-relaxed">
+                Digital lab workbooks, Packet Tracer simulation files (.pka), practice question banks, and mock exam drills.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. INTERACTIVE REGISTRATION & GOOGLE FORM INTEGRATION
+  ========================================================== -->
+  <section id="register" class="py-20 bg-[#0B1120] border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+        <!-- Left: Direct Registration & FAQ -->
+        <div class="lg:col-span-6 space-y-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#38BDF8]">
+              Admissions &amp; Counseling
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+              Start Your Cisco Certification Journey
+            </h2>
+            <p class="text-slate-300 text-sm sm:text-base mt-3 leading-relaxed">
+              Complete the quick pre-registration builder on the right to copy your preferred course &amp; schedule summary and launch our official <strong>Google Registration Form</strong> directly.
+            </p>
+          </div>
+
+          <!-- Direct Action Cards -->
+          <div class="space-y-3.5">
+            <a href="https://forms.gle/q67bZ4xmMNKxTAQo6" target="_blank" rel="noopener noreferrer"
+               class="flex items-center justify-between p-5 rounded-2xl bg-gradient-to-r from-[#0284C7]/20 to-[#06B6D4]/10 border border-sky-400/40 hover:border-sky-300 transition-all group">
+              <div>
+                <div class="text-xs font-bold uppercase text-sky-300">Official Enrollment Portal</div>
+                <div class="text-base sm:text-lg font-extrabold text-white mt-0.5">Open Google Registration Form</div>
+                <div class="text-xs font-mono-code text-slate-400 mt-0.5">https://forms.gle/q67bZ4xmMNKxTAQo6</div>
+              </div>
+              <span class="w-10 h-10 rounded-xl bg-[#0284C7] text-white flex items-center justify-center font-bold group-hover:translate-x-1 transition-transform">
+                &rarr;
+              </span>
+            </a>
+
+            <a href="https://www.facebook.com/NetworksProfessionals" target="_blank" rel="noopener noreferrer"
+               class="flex items-center justify-between p-5 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-sky-400/40 transition-all group">
+              <div>
+                <div class="text-xs font-bold uppercase text-cyan-300">Official Community &amp; Batch Updates</div>
+                <div class="text-base sm:text-lg font-extrabold text-white mt-0.5">Networks Professionals on Facebook</div>
+                <div class="text-xs font-mono-code text-slate-400 mt-0.5">facebook.com/NetworksProfessionals</div>
+              </div>
+              <span class="w-10 h-10 rounded-xl bg-slate-800 text-[#38BDF8] flex items-center justify-center font-bold group-hover:translate-x-1 transition-transform">
+                &rarr;
+              </span>
+            </a>
+          </div>
+
+          <!-- Interactive FAQ Accordion -->
+          <div id="faq" class="pt-4 space-y-3">
+            <h3 class="text-lg font-extrabold text-white mb-3">Frequently Asked Questions</h3>
+
+            <div class="rounded-2xl bg-slate-900/90 border border-slate-800 overflow-hidden">
+              <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between text-sm font-bold text-white cursor-pointer">
+                <span>Do I need prior networking experience to join these CCNA tracks?</span>
+                <span class="faq-icon text-[#38BDF8] text-lg">+</span>
+              </button>
+              <div class="faq-body hidden px-5 pb-4 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                No prior networking experience is required. We start from foundational networking concepts, IP addressing, and subnetting before advancing into Cybersecurity, Cloud Computing, or Artificial Intelligence labs.
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-900/90 border border-slate-800 overflow-hidden">
+              <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between text-sm font-bold text-white cursor-pointer">
+                <span>Are Cisco exam vouchers and study soft materials included?</span>
+                <span class="faq-icon text-[#38BDF8] text-lg">+</span>
+              </button>
+              <div class="faq-body hidden px-5 pb-4 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                Yes! Training options include full support for official Cisco certification exam vouchers, structured study notes, Packet Tracer lab files, and comprehensive exam preparation soft material.
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-900/90 border border-slate-800 overflow-hidden">
+              <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between text-sm font-bold text-white cursor-pointer">
+                <span>How do One-to-One (1-on-1) and Weekend classes work?</span>
+                <span class="faq-icon text-[#38BDF8] text-lg">+</span>
+              </button>
+              <div class="faq-body hidden px-5 pb-4 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                New group cohorts start every month with both Regular (weekday) and Weekend (Saturday/Sunday) options. If you need custom pacing or flexible hours, our Special 1-on-1 track is scheduled at your convenient timing.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Quick Registration / Contact Form -->
+        <div class="lg:col-span-6">
+          <div class="rounded-3xl bg-[#111c33] border border-sky-500/35 p-7 sm:p-9 shadow-2xl">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-6">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-[#06B6D4]">Quick Pre-Registration</span>
+                <h3 class="text-2xl font-extrabold text-white mt-0.5">Reserve Your Seat</h3>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 text-xs font-bold">
+                Monthly Intake Open
+              </span>
+            </div>
+
+            <form id="quick-reg-form" onsubmit="handleQuickRegister(event)" class="space-y-4">
+              <div>
+                <label for="reg-name" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                  Full Name *
+                </label>
+                <input id="reg-name" type="text" required placeholder="e.g., Muhammad Usman"
+                       class="w-full rounded-xl bg-slate-900 border border-slate-700 focus:border-[#38BDF8] focus:outline-none px-4 py-3 text-sm text-white placeholder-slate-500" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="reg-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                    WhatsApp / Contact Number *
+                  </label>
+                  <input id="reg-phone" type="tel" required placeholder="+92 3XX XXXXXXX"
+                         class="w-full rounded-xl bg-slate-900 border border-slate-700 focus:border-[#38BDF8] focus:outline-none px-4 py-3 text-sm text-white placeholder-slate-500" />
+                </div>
+                <div>
+                  <label for="reg-city" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                    City / Institution
+                  </label>
+                  <input id="reg-city" type="text" placeholder="e.g., Islamabad / Muzaffarabad / PGC"
+                         class="w-full rounded-xl bg-slate-900 border border-slate-700 focus:border-[#38BDF8] focus:outline-none px-4 py-3 text-sm text-white placeholder-slate-500" />
+                </div>
+              </div>
+
+              <div>
+                <label for="reg-course" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                  Select Flagship Training Program *
+                </label>
+                <select id="reg-course"
+                        class="w-full rounded-xl bg-slate-900 border border-slate-700 focus:border-[#38BDF8] focus:outline-none px-4 py-3 text-sm text-white">
+                  <option value="CCNA with Cybersecurity">CCNA with Cybersecurity (Certification + Vouchers + Soft Material)</option>
+                  <option value="CCNA with Cloud Computing">CCNA with Cloud Computing (Certification + Vouchers + Soft Material)</option>
+                  <option value="CCNA with Artificial Intelligence (AI)">CCNA with Artificial Intelligence (AI) (Certification + Vouchers + Soft Material)</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="reg-schedule" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                  Preferred Class Schedule *
+                </label>
+                <select id="reg-schedule"
+                        class="w-full rounded-xl bg-slate-900 border border-slate-700 focus:border-[#38BDF8] focus:outline-none px-4 py-3 text-sm text-white">
+                  <option value="Regular Classes (Weekday Batch)">Regular Classes (Weekday Monthly Batch)</option>
+                  <option value="Weekend Classes (For Professionals)">Weekend Classes (Saturday &amp; Sunday for Professionals)</option>
+                  <option value="Special One-to-One Classes (Convenient Timing)">Special One-to-One Classes (At Your Convenient Timing)</option>
+                </select>
+              </div>
+
+              <!-- Live Status Message Box (No alert()) -->
+              <div id="form-status-box" class="hidden rounded-xl bg-emerald-950/80 border border-emerald-500/40 p-4 text-xs sm:text-sm text-emerald-200 space-y-2">
+                <div class="font-bold text-emerald-300">✓ Details Ready! Redirecting to Official Google Registration Form...</div>
+                <p id="form-summary-text" class="text-slate-200"></p>
+                <a href="https://forms.gle/q67bZ4xmMNKxTAQo6" target="_blank" rel="noopener noreferrer"
+                   class="inline-block underline font-bold text-white">
+                  Click here if the Google Form did not open automatically &rarr;
+                </a>
+              </div>
+
+              <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <button type="submit"
+                        class="flex-1 py-4 px-6 rounded-xl bg-gradient-to-r from-[#0284C7] to-[#06B6D4] hover:from-sky-500 hover:to-cyan-400 text-white font-extrabold text-sm sm:text-base shadow-xl shadow-sky-500/25 transition-all cursor-pointer">
+                  Submit &amp; Open Google Form
+                </button>
+                <a href="https://forms.gle/q67bZ4xmMNKxTAQo6" target="_blank" rel="noopener noreferrer"
+                   class="py-4 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-center text-slate-200 font-bold text-sm transition-all">
+                  Direct Form Link
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="bg-[#090E1A] border-t border-slate-800 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-slate-800/80">
+        <div>
+          <div class="font-display font-extrabold text-xl text-white">
+            Engr. Ahmed Malik &bull; <span class="text-[#38BDF8]">Networks Professionals</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 mt-1.5">
+            Advisor to Cisco ASC/ITC &bull; CEO Networks Professionals &bull; Director Technology Awareness Program &bull; Cisco Master Trainer
+          </p>
+          <p class="text-xs text-slate-500 mt-1">
+            Main Collaborations: SCO &bull; Punjab Group of Colleges (PGC) &bull; TEVTA AJK
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="https://www.facebook.com/NetworksProfessionals" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 text-xs font-bold transition-colors">
+            <svg class="w-4 h-4 text-[#38BDF8]" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+            </svg>
+            <span>Facebook Page</span>
+          </a>
+          <a href="https://forms.gle/q67bZ4xmMNKxTAQo6" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#0284C7] hover:bg-sky-500 text-white text-xs font-bold transition-colors">
+            <span>Google Registration Form</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <span>&copy; 2026 Networks Professionals. All Rights Reserved.</span>
+        <span>CCNA with Cybersecurity &bull; Cloud Computing &bull; Artificial Intelligence</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Filtering, Form Pre-fill & Accordion Scripts -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+
+    // Program Track Filter
+    function filterPrograms(track, btn) {
+      document.querySelectorAll('.prog-filter-btn').forEach(b => {
+        b.classList.remove('bg-[#0284C7]', 'text-white');
+        b.classList.add('text-slate-300');
+      });
+      btn.classList.add('bg-[#0284C7]', 'text-white');
+      btn.classList.remove('text-slate-300');
+
+      document.querySelectorAll('.program-card').forEach(card => {
+        if (track === 'all' || card.getAttribute('data-track') === track) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Pre-select course from Program Cards and scroll to Registration Form
+    function selectCourseForForm(courseName) {
+      const courseSelect = document.getElementById('reg-course');
+      courseSelect.value = courseName;
+      document.getElementById('register').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => {
+        document.getElementById('reg-name').focus();
+      }, 450);
+    }
+
+    // FAQ Accordion
+    function toggleFaq(btn) {
+      const body = btn.nextElementSibling;
+      const icon = btn.querySelector('.faq-icon');
+      const isHidden = body.classList.contains('hidden');
+      body.classList.toggle('hidden');
+      icon.textContent = isHidden ? '−' : '+';
+    }
+
+    // Quick Registration Form Handler -> Copies summary & opens Google Form
+    function handleQuickRegister(e) {
+      e.preventDefault();
+      const name = document.getElementById('reg-name').value.trim();
+      const phone = document.getElementById('reg-phone').value.trim();
+      const city = document.getElementById('reg-city').value.trim() || 'Not specified';
+      const course = document.getElementById('reg-course').value;
+      const schedule = document.getElementById('reg-schedule').value;
+
+      const summary = `Applicant: ${name} | WhatsApp: ${phone} | City/Inst: ${city} | Program: ${course} | Schedule: ${schedule}`;
+      document.getElementById('form-summary-text').textContent = summary;
+      document.getElementById('form-status-box').classList.remove('hidden');
+
+      // Copy summary to clipboard for easy pasting into the Google Form
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = summary;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+      } catch (err) {}
+
+      window.open('https://forms.gle/q67bZ4xmMNKxTAQo6', '_blank', 'noopener,noreferrer');
+    }
+  </script>
+</body>
+</html>
